@@ -24,15 +24,7 @@ from src.reranking import (
 # Retrieve relevant document chunks
 # =====================================
 
-def retrieve_documents(
-    question,
-    collection_name=COLLECTION_NAME,
-    top_k=TOP_K,
-    rerank_top_k=RERANK_TOP_K,
-    use_reranking=True,
-    embedding_model=None,
-    reranker_model=None
-):
+def retrieve_documents(question,collection_name=COLLECTION_NAME,top_k=TOP_K,rerank_top_k=RERANK_TOP_K,use_reranking=True,embedding_model=None,reranker_model=None):
 
     if not question.strip():
         return []
@@ -72,6 +64,10 @@ def retrieve_documents(
             reranker_model,
             rerank_top_k
         )
+
+    else:
+
+        chunks = chunks[:rerank_top_k]
 
     return chunks
 
