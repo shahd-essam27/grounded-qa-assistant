@@ -61,3 +61,50 @@ def store_chunks(chunks, embeddings, collection):
     )
 
     return collection.count()
+# =====================================
+# Search stored document chunks
+# =====================================
+
+def search_chunks(collection, query_embedding, top_k):
+
+    total = collection.count()
+
+    if total == 0:
+        return []
+
+    if top_k <= 0:
+        return []
+
+    results = collection.query(
+        query_embeddings=[query_embedding],
+        n_results=min(top_k, total),
+        include=[
+            "documents",
+            "metadatas",
+            "distances"
+        ]
+    )
+
+    retrieved_chunks = []
+
+    for index in range(len(results["ids"][0])):
+
+        chunk = {
+            "id": results["ids"][0][index],
+
+            "text": results["documents"][0][index],
+
+            "metadata": results["metadatas"][0][index],
+
+            "distance": float(
+                results["distances"][0][index]
+            ),
+
+            "similarity": 1 - float(
+                results["distances"][0][index]
+            )
+        }
+
+        retrieved_chunks.append(chunk)
+
+    return retrieved_chunks
