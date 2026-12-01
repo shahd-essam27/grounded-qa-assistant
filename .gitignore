@@ -1,0 +1,45 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local documents
+data/*
+!data/README.md
+
+# Vector databases
+vector_store/
+chroma_db/
+*.sqlite3
+
+# Downloaded models
+models/
+.cache/
+*.safetensors
+*.gguf
+
+# Testing cache
+.pytest_cache/
+.coverage
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
