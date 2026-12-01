@@ -38,10 +38,14 @@ All tasks start unchecked. Mark a task [x] only after implementation or understa
 - [ ] Task 1.6: Verify setup
 
 **Required evidence:** Working environment, dependency list and sample corpus.
-- Evidence / test results:
-- Blockers:
-- Commit / PR:
-- Completion date:
+Evidence / test results:
+- Python 3.11 virtual environment configured.
+- All required Python libraries imported successfully.
+- No broken package requirements found.
+- Local Qwen2.5 3B generation verified.
+- Embedding and re-ranking models available locally.
+- GitHub repository initialized successfully.
+- Initial PDF corpus prepared and verified.
 
 ## Milestone 2 — PDF RAG Pipeline — Lab 6.1
 - [ ] Task 2.1: Load documents
