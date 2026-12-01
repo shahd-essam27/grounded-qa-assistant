@@ -12,10 +12,10 @@ All tasks start unchecked. Mark a task [x] only after implementation or understa
 - [ ] Milestone 7: Deployment & Documentation
 
 ## Milestone 0 — Theoretical Foundations
-- [ ] Task 0.1: Understand RAG
-- [ ] Task 0.2: Understand RAG architecture
-- [ ] Task 0.3: Document loading and chunking
-- [ ] Task 0.4: Embeddings and retrieval
+- [x] Task 0.1: Understand RAG
+- [x] Task 0.2: Understand RAG architecture
+- [x] Task 0.3: Document loading and chunking
+- [x] Task 0.4: Embeddings and retrieval
 - [ ] Task 0.5: Orchestration frameworks
 - [ ] Task 0.6: Retrieval optimization
 - [ ] Task 0.7: Grounding and citations
@@ -30,12 +30,12 @@ All tasks start unchecked. Mark a task [x] only after implementation or understa
 - Completion date:
 
 ## Milestone 1 — Environment & Project Setup
-- [ ] Task 1.1: Create workspace
-- [ ] Task 1.2: Configure Python
-- [ ] Task 1.3: Select tools
-- [ ] Task 1.4: Install dependencies
-- [ ] Task 1.5: Prepare corpus
-- [ ] Task 1.6: Verify setup
+- [x] Task 1.1: Create workspace
+- [x] Task 1.2: Configure Python
+- [x] Task 1.3: Select tools
+- [x] Task 1.4: Install dependencies
+- [x] Task 1.5: Prepare corpus
+- [x] Task 1.6: Verify setup
 
 **Required evidence:** Working environment, dependency list and sample corpus.
 Evidence / test results:
@@ -107,8 +107,8 @@ Evidence / test results:
 - Completion date:
 
 ## Milestone 6 — Grounded Q&A Assistant
-- [ ] Task 6.1: Select real corpus
-- [ ] Task 6.2: Build ingestion script
+- [x] Task 6.1: Select real corpus
+- [x] Task 6.2: Build ingestion script
 - [ ] Task 6.3: Integrate query pipeline
 - [ ] Task 6.4: Build clean UI
 - [ ] Task 6.5: Handle edge cases
@@ -117,6 +117,18 @@ Evidence / test results:
 
 **Required evidence:** Complete local assistant, ingestion script, UI and final evaluation table.
 - Evidence / test results:
+- Refactored ingestion into reusable modules:
+  - data_loader.py
+  - chunking.py
+  - embeddings.py
+  - vector_store.py
+  - ingestion.py
+- Preserved all existing function implementations.
+- Verified 4 readable PDF pages.
+- Verified 17 document chunks.
+- Verified 384-dimensional embeddings.
+- Verified existing chunk identifiers.
+- Verified persistent storage without duplicate records.
 - Blockers:
 - Commit / PR:
 - Completion date:
