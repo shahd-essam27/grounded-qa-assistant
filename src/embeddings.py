@@ -39,3 +39,15 @@ def generate_embeddings(chunks, model):
     )
 
     return embeddings.tolist()
+# =====================================
+# Generate question embedding
+# =====================================
+
+def embed_query(question, model):
+
+    embedding = model.encode(
+        question,
+        normalize_embeddings=True
+    )
+
+    return embedding.tolist()
