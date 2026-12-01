@@ -117,6 +117,18 @@ Evidence / test results:
 
 **Required evidence:** Complete local assistant, ingestion script, UI and final evaluation table.
 - Evidence / test results:
+- Refactored ingestion into reusable modules:
+  - data_loader.py
+  - chunking.py
+  - embeddings.py
+  - vector_store.py
+  - ingestion.py
+- Preserved all existing function implementations.
+- Verified 4 readable PDF pages.
+- Verified 17 document chunks.
+- Verified 384-dimensional embeddings.
+- Verified existing chunk identifiers.
+- Verified persistent storage without duplicate records.
 - Blockers:
 - Commit / PR:
 - Completion date:
