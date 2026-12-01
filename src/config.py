@@ -52,7 +52,7 @@ DISTANCE_METRIC = "cosine"
 
 TOP_K = 10
 
-RERANK_TOP_K = 3
+RERANK_TOP_K = 5
 
 
 # =============================
